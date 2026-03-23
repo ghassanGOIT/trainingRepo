@@ -1,2 +1,2 @@
-console.log("Welcome Tayma! :)")
-console.log("Oh no")
+const x = 55
+x = x/10
